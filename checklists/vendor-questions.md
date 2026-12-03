@@ -1,10 +1,12 @@
 # Questions to send the companies you rely on
 
-**Updated:** 2026-12-03 · General guidance, no guarantees.
+**Updated:** 2026-12-03 (message openers added) · General guidance, no guarantees.
 
-Copy a list into each vendor's support form or an email to your account contact. You do not need to understand every term. The vendor does, and how they answer tells you what you need to know.
+Start with your website host, then work through your other providers. Copy a message, opener and all, into each vendor's support form or an email to your account contact. You do not need to understand every term. The vendor does, and how they answer tells you what you need to know.
 
 ## Your website host
+
+Hello. We are reviewing our security in light of the move to post-quantum encryption. Could you answer the following for our hosting account?
 
 - Does our website accept post-quantum key exchange (hybrid ML-KEM, also written X25519MLKEM768) from visitors today? If not, on what date will it?
 - Is TLS 1.3 switched on for our site, and are TLS 1.0 and 1.1 switched off?
@@ -16,10 +18,14 @@ Copy a list into each vendor's support form or an email to your account contact.
 - Is two-step sign-in available for our hosting account, and do you support passkeys or security keys?
 - If you have a security incident that affects us, how and how quickly will we be told?
 
+Thank you.
+
 **Good answer:** a date or "already on", the name of the certificate issuer, and a clear line between what they update and what you update.
 **Worrying answer:** "we have not looked at that", no backups unless you pay extra, or plain FTP still in use.
 
 ## Your domain registrar and DNS provider
+
+Hello. We are reviewing the security of our domain name. Could you answer the following for our account?
 
 - Who is listed as the legal owner (registrant) of our domain, and which email address receives renewal and recovery notices?
 - Is the transfer lock (registrar lock) on for our domain?
@@ -30,10 +36,14 @@ Copy a list into each vendor's support form or an email to your account contact.
 - Is DNSSEC enabled for our domain, and what is your plan for post-quantum DNSSEC when the standard is ready?
 - Do you alert us when DNS records or contact details change?
 
+Thank you.
+
 **Good answer:** the organization is the owner, the lock is on, and changes need more than a phone call. "We are following the standard" is a fair answer on post-quantum DNSSEC today.
 **Worrying answer:** the owner is a person who has left, or support will change contact details for anyone who knows the domain name.
 
 ## Your email provider
+
+Hello. We are reviewing the security of our email. Could you answer the following for our organization's account?
 
 - Is two-step sign-in required for every user, including administrators?
 - Are SPF, DKIM and DMARC set up correctly for our domain, so others cannot send mail that appears to come from us?
@@ -42,12 +52,16 @@ Copy a list into each vendor's support form or an email to your account contact.
 - Do you use post-quantum encryption for mail in transit and for our connections to you? If not, when?
 - Can we see a report of sign-ins from unfamiliar locations or devices?
 
+Thank you.
+
 **Good answer:** two-step sign-in can be enforced for everyone, and SPF, DKIM and DMARC all pass.
 **Worrying answer:** two-step sign-in is optional per person, or nobody can say whether DMARC is set.
 
 ## Every other platform
 
 Payments, donor or customer database, accounting, file storage, scheduling, newsletters, payroll.
+
+Hello. We are reviewing the security of the services we rely on, in light of the move to post-quantum encryption. Could you answer the following for our account?
 
 - Do you have a published plan for moving to post-quantum encryption, and what is the target date?
 - Do connections to your service use post-quantum key exchange today?
@@ -58,6 +72,8 @@ Payments, donor or customer database, accounting, file storage, scheduling, news
 - If you have a breach that involves our data, how and how quickly will we be told?
 - Do you have an independent security audit report, such as SOC 2, that you can share?
 
+Thank you.
+
 **Good answer:** a public page with a plan and a date, and a full export you can run yourself.
 **Worrying answer:** no plan and no date from a company holding your most sensitive records, or no way to take your data out.
 
@@ -65,9 +81,13 @@ Payments, donor or customer database, accounting, file storage, scheduling, news
 
 Skip this if nobody logs in to a server on your behalf.
 
+Hello. We are reviewing how our servers are accessed, in light of the move to post-quantum encryption. Could you answer the following?
+
 - Which version of OpenSSH do our servers and your computers run, and do your connections use post-quantum key exchange?
 - Do any logins still use passwords, or RSA keys shorter than 3072 bits?
 - Who holds login keys to our systems, and have the keys of people who left been removed?
 - Do you build or compile software on our live server? (Large builds on a small live server can run it out of memory and take sites offline. Building elsewhere and shipping the finished result avoids that.)
 - How quickly are security updates applied to our server, and who is responsible?
 - Where are our backups, and when was a restore last tested?
+
+Thank you.
